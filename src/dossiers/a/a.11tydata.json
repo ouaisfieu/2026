@@ -1,0 +1,7 @@
+{
+  "doc": "dossier-a",
+  "layout": "chapter.njk",
+  "tags": [
+    "dossier-a"
+  ]
+}

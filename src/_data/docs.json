@@ -1,0 +1,5 @@
+{
+  "rapport": { "label": "Rapport principal", "short": "Rapport", "base": "/rapport/" },
+  "dossier-a": { "label": "Dossier A · Le choc des réalités matérielles", "short": "Dossier A", "base": "/dossiers/a/" },
+  "dossier-b": { "label": "Dossier B · Les amortisseurs qui ont cédé", "short": "Dossier B", "base": "/dossiers/b/" }
+}

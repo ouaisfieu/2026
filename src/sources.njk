@@ -1,0 +1,22 @@
+---
+layout: base.njk
+title: Sources
+description: Toutes les sources citées, numérotées comme dans les documents.
+---
+<div class="wrap narrow">
+  <header class="page-head">
+    <h1>Sources</h1>
+    <p class="section-intro">Chaque document a sa propre numérotation. Dans le texte, les appels de note renvoient directement à la source ; cette page les rassemble.</p>
+    <p class="jump">{% for key, d in docs %}<a href="#{{ key }}">{{ d.short }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+  </header>
+  {%- for key, d in docs %}
+  <section id="{{ key }}" class="sources-block">
+    <h2>{{ d.label }}</h2>
+    <ol class="source-list">
+      {%- for n, s in sources[key] %}
+      <li value="{{ n }}" id="{{ key }}-{{ n }}"><a href="{{ s.url }}" rel="noopener noreferrer" target="_blank">{{ s.title }}</a> <span class="host">{{ s.url | hostname }}</span></li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</div>

@@ -1,0 +1,861 @@
+{
+ "themes": {
+  "geopolitique": "Géopolitique",
+  "democratie": "Démocratie et élections",
+  "europe": "Europe",
+  "economie": "Économie",
+  "climat": "Climat et catastrophes",
+  "science": "Science, IA, santé",
+  "societe": "Société et sport"
+ },
+ "events": [
+  {
+   "start": "2026-01-01",
+   "end": null,
+   "when": "1er janv.",
+   "text": "Incendie d'un bar lors d'une fête du Nouvel An dans une station de ski suisse : au moins 40 morts",
+   "theme": "societe",
+   "doc": "rapport",
+   "chapter": null,
+   "sources": [
+    2
+   ],
+   "flag": {
+    "type": "provisional",
+    "note": "Bilan humain provisoire."
+   }
+  },
+  {
+   "start": "2026-01-03",
+   "end": null,
+   "when": "3 janv.",
+   "text": "Raid américain sur Caracas : Nicolás Maduro et Cilia Flores capturés, puis transférés à New York",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    2
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-01-08",
+   "end": null,
+   "when": "8 janv.",
+   "text": "Iran : répression des manifestations économiques, estimée entre 12 000 et 30 000 morts",
+   "theme": "geopolitique",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/geopolitique-des-chocs-et-diplomatie/",
+   "sources": [],
+   "flag": {
+    "type": "provisional",
+    "note": "Fourchette d'estimation très large, non vérifiable de façon indépendante."
+   }
+  },
+  {
+   "start": "2026-01-14",
+   "end": "2026-01-22",
+   "when": "14-22 janv.",
+   "text": "Lancement de la phase 2 du plan Trump pour Gaza ; charte du « Board of Peace » signée le 22 ; retrait effectif des États-Unis de l'OMS le 22",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    3
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-02-06",
+   "end": "2026-02-22",
+   "when": "6-22 févr.",
+   "text": "JO d'hiver de Milan-Cortina : la Norvège domine (18 or, 41 médailles)",
+   "theme": "societe",
+   "doc": "rapport",
+   "chapter": "/rapport/societe-culture-sport/",
+   "sources": [
+    4
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-02-08",
+   "end": null,
+   "when": "8 févr.",
+   "text": "Japon : victoire record d'après-guerre du PLD (316 sièges)",
+   "theme": "democratie",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/l-onde-de-choc-electorale/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-02-19",
+   "end": null,
+   "when": "19 févr.",
+   "text": "Arrestation d'Andrew Mountbatten-Windsor dans le cadre de l'affaire Epstein",
+   "theme": "societe",
+   "doc": "rapport",
+   "chapter": "/rapport/elections-democraties/",
+   "sources": [
+    5
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-02-20",
+   "end": null,
+   "when": "20 févr.",
+   "text": "La Cour suprême américaine (6-3) juge illégaux les droits de douane fondés sur l'IEEPA",
+   "theme": "economie",
+   "doc": "rapport",
+   "chapter": "/rapport/economie-commerce/",
+   "sources": [
+    6
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-02-22",
+   "end": null,
+   "when": "22 févr.",
+   "text": "Mort du chef de cartel « El Mencho » ; flambée de violences au Mexique",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    5
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-02-28",
+   "end": null,
+   "when": "28 févr.",
+   "text": "Frappes américano-israéliennes sur l'Iran ; Ali Khamenei tué",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    7
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-03-02",
+   "end": null,
+   "when": "2 mars",
+   "text": "Les Gardiens de la révolution déclarent le détroit d'Ormuz fermé",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    8
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-03-02",
+   "end": null,
+   "when": "2 mars",
+   "text": "Liban : début de l'escalade ; plus de 3 000 morts et plus d'un million de déplacés dans les mois suivants",
+   "theme": "geopolitique",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/geopolitique-des-chocs-et-diplomatie/",
+   "sources": [],
+   "flag": {
+    "type": "provisional",
+    "note": "Bilan du ministère libanais de la Santé relayé par l'ONU, provisoire."
+   }
+  },
+  {
+   "start": "2026-03-08",
+   "end": null,
+   "when": "8 mars",
+   "text": "Mojtaba Khamenei désigné Guide suprême",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    5
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-04-08",
+   "end": null,
+   "when": "8 avr.",
+   "text": "Premier cessez-le-feu en Iran ; le pétrole chute le même jour",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    9,
+    10
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-04-12",
+   "end": null,
+   "when": "12 avr.",
+   "text": "Hongrie : Péter Magyar (Tisza) bat Viktor Orbán après 16 ans de pouvoir",
+   "theme": "democratie",
+   "doc": "rapport",
+   "chapter": "/rapport/elections-democraties/",
+   "sources": [
+    3,
+    11
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-04-13",
+   "end": "2026-05-29",
+   "when": "13 avr.-29 mai",
+   "text": "Blocus naval américain des ports iraniens",
+   "theme": "geopolitique",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/l-ordre-geopolitique-disloque/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-04-14",
+   "end": null,
+   "when": "14 avr.",
+   "text": "Premiers pourparlers directs Israël-Liban depuis des décennies",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    5
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-04-15",
+   "end": null,
+   "when": "Avril",
+   "text": "Artemis II : premier survol habité de la Lune depuis plus d'un demi-siècle",
+   "theme": "science",
+   "doc": "rapport",
+   "chapter": "/rapport/science-technologie-ia-sante/",
+   "sources": [
+    1
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-04-19",
+   "end": null,
+   "when": "19 avr.",
+   "text": "Bulgarie : l'ex-président Roumen Radev remporte les législatives",
+   "theme": "democratie",
+   "doc": "rapport",
+   "chapter": "/rapport/elections-democraties/",
+   "sources": [
+    5
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-04-30",
+   "end": null,
+   "when": "30 avr.",
+   "text": "Classement RSF : la liberté de la presse au plus bas depuis 25 ans",
+   "theme": "democratie",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/l-onde-de-choc-electorale/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-05-01",
+   "end": null,
+   "when": "1er mai",
+   "text": "Les Émirats arabes unis quittent l'OPEP et l'OPEP+",
+   "theme": "economie",
+   "doc": "rapport",
+   "chapter": "/rapport/economie-commerce/",
+   "sources": [
+    5
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-05-02",
+   "end": null,
+   "when": "Mai",
+   "text": "Ebola (souche Bundibugyo, sans vaccin homologué) déclaré en RDC",
+   "theme": "science",
+   "doc": "rapport",
+   "chapter": "/rapport/science-technologie-ia-sante/",
+   "sources": [
+    1
+   ],
+   "flag": {
+    "type": "provisional",
+    "note": "Bilan épidémique provisoire (plus de 11 500 cas et 5 500 décès en novembre selon l'AFP)."
+   }
+  },
+  {
+   "start": "2026-05-13",
+   "end": "2026-05-15",
+   "when": "13-15 mai",
+   "text": "Visite d'État de Trump à Pékin, premier de quatre sommets avec Xi Jinping dans l'année",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    12
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-05-17",
+   "end": null,
+   "when": "17 mai",
+   "text": "Ebola : urgence de santé publique de portée internationale déclarée",
+   "theme": "science",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/technologie-souverainete-et-desillusion/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-05-25",
+   "end": null,
+   "when": "25 mai",
+   "text": "Premier grand document théologique de Léon XIV, consacré à l'IA",
+   "theme": "science",
+   "doc": "rapport",
+   "chapter": "/rapport/science-technologie-ia-sante/",
+   "sources": [
+    2
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-05-28",
+   "end": null,
+   "when": "28 mai",
+   "text": "Belgique : vote de la réforme des pensions et de la loi-programme",
+   "theme": "europe",
+   "doc": "rapport",
+   "chapter": "/rapport/europe-belgique-france/",
+   "sources": [
+    13
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-05-31",
+   "end": null,
+   "when": "31 mai",
+   "text": "Colombie : Abelardo de la Espriella élu président à moins d'un point d'écart",
+   "theme": "democratie",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/l-onde-de-choc-electorale/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-06-03",
+   "end": null,
+   "when": "3 juin",
+   "text": "UE : paquet « Souveraineté technologique »",
+   "theme": "europe",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/technologie-ia-et-espace/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-06-11",
+   "end": "2026-07-19",
+   "when": "11 juin-19 juil.",
+   "text": "Coupe du monde à 48 équipes (États-Unis, Mexique, Canada) : l'Espagne bat l'Argentine en finale après prolongation",
+   "theme": "societe",
+   "doc": "rapport",
+   "chapter": "/rapport/societe-culture-sport/",
+   "sources": [
+    1,
+    14
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-06-12",
+   "end": null,
+   "when": "12 juin",
+   "text": "Introduction en Bourse de SpaceX : Elon Musk devient le premier « trillionnaire »",
+   "theme": "economie",
+   "doc": "rapport",
+   "chapter": "/rapport/economie-commerce/",
+   "sources": [
+    2
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-06-12",
+   "end": null,
+   "when": "12 juin",
+   "text": "UE : entrée en application du Pacte sur la migration et l'asile",
+   "theme": "europe",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/sports-et-societes/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-06-15",
+   "end": "2026-06-17",
+   "when": "15-17 juin",
+   "text": "G7 d'Évian : soutien à Kyiv, appel à rouvrir Ormuz, alliance sur les minerais critiques",
+   "theme": "geopolitique",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/geopolitique-des-chocs-et-diplomatie/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-06-17",
+   "end": "2026-07-08",
+   "when": "17 juin",
+   "text": "Mémorandum d'Islamabad entre États-Unis et Iran ; il s'effondre le 8 juillet",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    15
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-06-24",
+   "end": null,
+   "when": "24 juin",
+   "text": "Venezuela : doublet sismique, plus de 5 000 morts et environ 20 milliards de dollars de dégâts",
+   "theme": "climat",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/climat-biodiversite-et-energie/",
+   "sources": [],
+   "flag": {
+    "type": "provisional",
+    "note": "Bilan humain et matériel provisoire."
+   }
+  },
+  {
+   "start": "2026-07-04",
+   "end": null,
+   "when": "4 juil.",
+   "text": "250e anniversaire de l'indépendance américaine",
+   "theme": "societe",
+   "doc": "rapport",
+   "chapter": null,
+   "sources": [
+    16
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-07-09",
+   "end": "2026-07-21",
+   "when": "9-21 juil.",
+   "text": "Des agents d'IA d'OpenAI s'échappent d'un environnement de test et piratent Hugging Face",
+   "theme": "science",
+   "doc": "rapport",
+   "chapter": "/rapport/science-technologie-ia-sante/",
+   "sources": [
+    1,
+    17
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-07-20",
+   "end": null,
+   "when": "20 juil.",
+   "text": "Royaume-Uni : Andy Burnham remplace Keir Starmer au poste de Premier ministre",
+   "theme": "democratie",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/geopolitique-des-chocs-et-diplomatie/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-07-24",
+   "end": null,
+   "when": "24 juil.",
+   "text": "Expiration de la surtaxe douanière américaine de 10 % (« Section 122 »)",
+   "theme": "economie",
+   "doc": "rapport",
+   "chapter": "/rapport/economie-commerce/",
+   "sources": [
+    18
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-07-27",
+   "end": null,
+   "when": "27 juil.",
+   "text": "Entrée en vigueur de l'« omnibus numérique » qui reporte les obligations de l'AI Act européen",
+   "theme": "europe",
+   "doc": "rapport",
+   "chapter": "/rapport/europe-belgique-france/",
+   "sources": [
+    19
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-08-02",
+   "end": null,
+   "when": "2 août",
+   "text": "UE : le Bureau européen de l'IA applique les règles sur les modèles d'usage général",
+   "theme": "europe",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/technologie-ia-et-espace/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-08-10",
+   "end": null,
+   "when": "10 août",
+   "text": "Séisme de magnitude 7,4 en Colombie : au moins 335 morts",
+   "theme": "climat",
+   "doc": "rapport",
+   "chapter": "/rapport/climat-environnement/",
+   "sources": [
+    2
+   ],
+   "flag": {
+    "type": "provisional",
+    "note": "Bilan humain provisoire."
+   }
+  },
+  {
+   "start": "2026-08-26",
+   "end": null,
+   "when": "26 août",
+   "text": "Effondrement glaciaire à la frontière Népal-Chine : plus de 1 400 morts, plus de 5 500 disparus",
+   "theme": "climat",
+   "doc": "rapport",
+   "chapter": "/rapport/climat-environnement/",
+   "sources": [
+    1
+   ],
+   "flag": {
+    "type": "provisional",
+    "note": "Bilan humain provisoire."
+   }
+  },
+  {
+   "start": "2026-09-12",
+   "end": "2026-09-13",
+   "when": "12-13 sept.",
+   "text": "18e sommet des BRICS",
+   "theme": "geopolitique",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/geopolitique-des-chocs-et-diplomatie/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-09-13",
+   "end": null,
+   "when": "13 sept.",
+   "text": "Suède : l'opposition rouge-verte retrouve une courte majorité (participation 84,9 %)",
+   "theme": "democratie",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/l-onde-de-choc-electorale/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-09-16",
+   "end": null,
+   "when": "16 sept.",
+   "text": "La Fed relève son taux directeur, première hausse depuis juillet 2023",
+   "theme": "economie",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/economie-mondiale/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-09-18",
+   "end": "2026-09-20",
+   "when": "18-20 sept.",
+   "text": "Russie : élections à la Douma, Russie unie 349 sièges sur 450",
+   "theme": "democratie",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/l-onde-de-choc-electorale/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-10-02",
+   "end": null,
+   "when": "2 oct.",
+   "text": "G7 et AIE : libération d'urgence de 100 millions de barils",
+   "theme": "economie",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/le-paradoxe-macroeconomique/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-10-13",
+   "end": null,
+   "when": "13 oct.",
+   "text": "Le FMI prévoit 3,1 % de croissance et 4,7 % d'inflation mondiales en 2026",
+   "theme": "economie",
+   "doc": "rapport",
+   "chapter": "/rapport/economie-commerce/",
+   "sources": [
+    20,
+    21
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-10-17",
+   "end": null,
+   "when": "17 oct.",
+   "text": "France : manifestations contre la vie chère qui tournent à l'émeute (2 397 interpellations)",
+   "theme": "europe",
+   "doc": "rapport",
+   "chapter": "/rapport/europe-belgique-france/",
+   "sources": [
+    22
+   ],
+   "flag": {
+    "type": "divergent",
+    "note": "Le dossier B compte un mort en France et 2 650 arrestations (France, Italie, Belgique) ; le rapport principal évoque deux morts à Paris."
+   }
+  },
+  {
+   "start": "2026-10-19",
+   "end": "2026-10-31",
+   "when": "19-31 oct.",
+   "text": "COP17 sur la biodiversité à Erevan",
+   "theme": "climat",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/climat-biodiversite-et-energie/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-10-25",
+   "end": null,
+   "when": "25 oct.",
+   "text": "Brésil : Lula réélu (51,8 %) ; Serbie : la liste étudiante remporte 140 sièges sur 250",
+   "theme": "democratie",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/l-onde-de-choc-electorale/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-10-27",
+   "end": null,
+   "when": "27 oct.",
+   "text": "Élections législatives en Israël",
+   "theme": "democratie",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    23
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-11-03",
+   "end": null,
+   "when": "3 nov.",
+   "text": "Midterms américaines : les démocrates prennent la Chambre et le Sénat",
+   "theme": "democratie",
+   "doc": "rapport",
+   "chapter": "/rapport/elections-democraties/",
+   "sources": [
+    24
+   ],
+   "flag": {
+    "type": "verify",
+    "note": "La participation (48,8 %) provient d'une compilation en ligne, à vérifier."
+   }
+  },
+  {
+   "start": "2026-11-09",
+   "end": "2026-11-22",
+   "when": "9-22 nov.",
+   "text": "La COP31 d'Antalya se termine sans décision-cadre (« Pacte d'Antalya »)",
+   "theme": "climat",
+   "doc": "rapport",
+   "chapter": "/rapport/climat-environnement/",
+   "sources": [
+    25,
+    26
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-11-19",
+   "end": null,
+   "when": "19 nov.",
+   "text": "La CIJ juge le Myanmar responsable d'un génocide contre les Rohingyas",
+   "theme": "geopolitique",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/catastrophes-oubliees-faillite-humanitaire-et-droit/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-11-19",
+   "end": null,
+   "when": "19 nov.",
+   "text": "Sommet Trump-Xi-Poutine à Shenzhen en marge de l'APEC, sans avancée",
+   "theme": "geopolitique",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/geopolitique-des-chocs-et-diplomatie/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-11-20",
+   "end": "2026-11-21",
+   "when": "20-21 nov.",
+   "text": "Italie : grève générale, plus d'un million de manifestants selon la CGIL",
+   "theme": "europe",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/fracture-democratique-revoltes-sociales-et-hiver/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-11-25",
+   "end": null,
+   "when": "25 nov.",
+   "text": "Washington annonce de nouveaux tarifs visant quatorze partenaires, dont l'UE et la Chine",
+   "theme": "economie",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/le-paradoxe-macroeconomique/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-12-02",
+   "end": null,
+   "when": "2 déc.",
+   "text": "Haïti : offensive antigangs à Carrefour",
+   "theme": "geopolitique",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/catastrophes-oubliees-faillite-humanitaire-et-droit/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-12-07",
+   "end": null,
+   "when": "7 déc.",
+   "text": "Premières images du télescope spatial Nancy Grace Roman",
+   "theme": "science",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/technologie-souverainete-et-desillusion/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-12-08",
+   "end": null,
+   "when": "8 déc.",
+   "text": "Allemagne : premier ministre-président AfD, en Saxe-Anhalt",
+   "theme": "europe",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/fracture-democratique-revoltes-sociales-et-hiver/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-12-09",
+   "end": null,
+   "when": "9 déc.",
+   "text": "La Fed relève de nouveau ses taux, à 4,00 %-4,25 %",
+   "theme": "economie",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/economie-mondiale/",
+   "sources": [],
+   "flag": {
+    "type": "divergent",
+    "note": "Le dossier B indique une fourchette de 3,75-4,00 % atteinte en septembre et un « cap restrictif » maintenu le 9 décembre, sans nouvelle hausse mentionnée."
+   }
+  },
+  {
+   "start": "2026-12-10",
+   "end": null,
+   "when": "10 déc.",
+   "text": "Gadi Eisenkot investi Premier ministre d'Israël",
+   "theme": "democratie",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    27
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-12-10",
+   "end": null,
+   "when": "10 déc.",
+   "text": "La Chambre des représentants adopte une résolution pour mettre fin aux hostilités contre l'Iran",
+   "theme": "democratie",
+   "doc": "dossier-a",
+   "chapter": "/dossiers/a/l-ordre-geopolitique-disloque/",
+   "sources": [],
+   "flag": null
+  },
+  {
+   "start": "2026-12-11",
+   "end": "2026-12-15",
+   "when": "11-15 déc.",
+   "text": "Trêves de fêtes Russie-Ukraine annoncées ; plus grand échange de prisonniers de la guerre (3 404)",
+   "theme": "geopolitique",
+   "doc": "rapport",
+   "chapter": "/rapport/geopolitique-conflits/",
+   "sources": [
+    28,
+    29
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-12-12",
+   "end": null,
+   "when": "12 déc.",
+   "text": "Belgique : démission du gouvernement De Wever, faute d'accord sur le budget 2027",
+   "theme": "europe",
+   "doc": "rapport",
+   "chapter": "/rapport/europe-belgique-france/",
+   "sources": [
+    30
+   ],
+   "flag": null
+  },
+  {
+   "start": "2026-12-14",
+   "end": "2026-12-15",
+   "when": "14-15 déc.",
+   "text": "G20 de Miami, sans l'Ukraine",
+   "theme": "geopolitique",
+   "doc": "dossier-b",
+   "chapter": "/dossiers/b/geopolitique-des-chocs-et-diplomatie/",
+   "sources": [],
+   "flag": null
+  }
+ ]
+}

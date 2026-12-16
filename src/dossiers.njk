@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: Dossiers complémentaires
+permalink: /dossiers/
+---
+<div class="wrap narrow">
+  <header class="page-head">
+    <h1>Dossiers complémentaires</h1>
+    <p class="section-intro">Deux versions de travail de la rétrospective, rédigées à partir d'autres corpus de sources. Elles recoupent le rapport principal sur les grands faits mais divergent parfois sur les chiffres : ces écarts sont signalés dans le texte et recensés sur la page <a href="/methode/">À vérifier</a>.</p>
+  </header>
+  {%- for key in ["a", "b"] %}{% set d = dossiers[key] %}{% set coll = collections["dossier-" + key] %}
+  <section class="panel dossier-card">
+    <p class="hero-kicker">Dossier {{ key | upper }} · {{ coll.length }} pages · {{ sources["dossier-" + key] | dictsort | length }} sources</p>
+    <h2><a href="/dossiers/{{ key }}/introduction/">{{ d.headline | capitalize }}</a></h2>
+    <ol class="dossier-toc">
+      {%- for p in coll %}<li><a href="{{ p.url }}">{{ p.data.title }}</a></li>{% endfor %}
+    </ol>
+    <p><a href="/telechargements/{{ d.file }}">Télécharger le document d'origine (.docx)</a></p>
+  </section>
+  {%- endfor %}
+</div>

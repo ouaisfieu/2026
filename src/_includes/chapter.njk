@@ -1,0 +1,57 @@
+---
+layout: base.njk
+---
+{%- set coll = collections[doc] -%}
+{%- set body = content | annotate(doc) | citeify(doc) | decorate -%}
+{%- set headings = body | toc -%}
+{%- set cited = content | citedSources(doc) -%}
+<article class="chapter wrap">
+  <header class="chapter-head">
+    <p class="crumbs">
+      {% if doc == "rapport" %}<a href="/">Rapport principal</a>{% else %}<a href="/dossiers/">Dossiers complémentaires</a> › <a href="{{ docs[doc].base }}introduction/">{{ docs[doc].short }}</a>{% endif %}
+      {% if number %}<span class="chapnum">Chapitre {{ number }} / 8</span>{% endif %}
+    </p>
+    <h1>{{ title }}</h1>
+    {% if doc != "rapport" %}<p class="doc-note">{{ docs[doc].label }} · document de travail complémentaire au rapport principal.</p>{% endif %}
+  </header>
+  <div class="chapter-grid">
+    <aside class="chapter-side" aria-label="Dans ce document">
+      <details class="side-nav" open>
+        <summary>{{ docs[doc].short }}</summary>
+        <ol>
+          {%- for p in coll %}
+          <li><a href="{{ p.url }}" {% if p.url == page.url %}aria-current="page"{% endif %}>{{ p.data.short }}</a></li>
+          {%- endfor %}
+          <li><a href="/sources/#{{ doc }}">Sources</a></li>
+        </ol>
+      </details>
+      {% if headings.length > 1 %}
+      <nav class="toc" aria-label="Sommaire du chapitre">
+        <p class="toc-title">Sur cette page</p>
+        <ol>{% for h in headings %}<li><a href="#{{ h.id }}">{{ h.text }}</a></li>{% endfor %}</ol>
+      </nav>
+      {% endif %}
+    </aside>
+    <div class="prose">
+      {{ body | safe }}
+
+      {% if cited.length %}
+      <section class="cited" aria-labelledby="cited-title">
+        <h2 id="cited-title">Sources citées dans cette page</h2>
+        <ol class="source-list">
+          {%- for s in cited %}
+          <li value="{{ s.n }}"><a href="{{ s.url }}" rel="noopener noreferrer" target="_blank">{{ s.title }}</a> <span class="host">{{ s.url | hostname }}</span></li>
+          {%- endfor %}
+        </ol>
+      </section>
+      {% endif %}
+
+      <nav class="pager" aria-label="Pages voisines">
+        {%- set prev = coll | getPreviousCollectionItem(page) -%}
+        {%- set next = coll | getNextCollectionItem(page) -%}
+        {% if prev %}<a class="pager-prev" href="{{ prev.url }}"><span>Précédent</span>{{ prev.data.short }}</a>{% else %}<span></span>{% endif %}
+        {% if next %}<a class="pager-next" href="{{ next.url }}"><span>Suivant</span>{{ next.data.short }}</a>{% endif %}
+      </nav>
+    </div>
+  </div>
+</article>

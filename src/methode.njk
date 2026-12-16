@@ -1,0 +1,39 @@
+---
+layout: base.njk
+title: À vérifier, provisoire, écarts
+description: Les chiffres fragiles de la rétrospective, recensés et reliés au texte.
+permalink: /methode/
+---
+<div class="wrap narrow">
+  <header class="page-head">
+    <h1>Ce qu'il faut lire avec prudence</h1>
+    <p class="section-intro">Une rétrospective arrêtée au {{ site.asOf }} repose en partie sur des compilations secondaires et sur des bilans non consolidés. Plutôt que de lisser ces fragilités, le site les signale directement dans le texte. Survolez ou sélectionnez un passage marqué pour lire la réserve.</p>
+  </header>
+
+  <ul class="legend legend-big">
+    <li><span class="flag flag-verify flag-inline">à vérifier</span> Donnée issue d'une compilation encyclopédique ou d'un agrégateur, non d'une source primaire. Le rapport recommande de la vérifier avant toute reprise.</li>
+    <li><span class="flag flag-provisional flag-inline">provisoire</span> Bilan humain, épidémique ou matériel encore évolutif, parfois produit par une partie au conflit.</li>
+    <li><span class="flag flag-divergent flag-inline">écart</span> Chiffre qui diffère entre le rapport principal et l'un des dossiers complémentaires, ou entre deux sources citées.</li>
+  </ul>
+
+  {%- for type, t in annotations.types %}
+  <section class="flag-group" aria-labelledby="g-{{ type }}">
+    <h2 id="g-{{ type }}"><span class="flag flag-{{ type }} flag-inline">{{ t.label }}</span> {{ t.title }}</h2>
+    <ul class="flag-list">
+      {%- for a in annotationIndex | where("type", type) %}
+      <li>
+        <blockquote>« {{ a.text }} »</blockquote>
+        <p class="fl-note">{{ a.note }}</p>
+        <p class="fl-where">{{ docs[a.doc].short }}{% if a.pageTitle %} · <a href="{{ a.url }}">{{ a.pageTitle }}</a>{% endif %}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endfor %}
+
+  <section class="panel">
+    <h2>Mises en garde du rapport</h2>
+    <p>Le rapport principal formule lui-même ses réserves méthodologiques : <a href="/rapport/mises-en-garde/">lire les mises en garde</a>.</p>
+    <p>Les dossiers complémentaires précisent aussi leurs limites dans leur introduction (<a href="/dossiers/a/introduction/">dossier A</a>, <a href="/dossiers/b/introduction/">dossier B</a>) : projections du FMI arrêtées fin septembre, bilans assurantiels limités au premier semestre, décisions des banques centrales attendues les 17 et 18 décembre.</p>
+  </section>
+</div>

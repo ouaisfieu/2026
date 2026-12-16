@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title and page.url != "/" %}{{ title | striptags }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ description or site.tagline }}">
+  <meta property="og:title" content="{{ (title or site.title) | striptags }}">
+  <meta property="og:description" content="{{ description or site.tagline }}">
+  <meta property="og:type" content="article">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body class="{{ bodyClass }}">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="/"><span class="brand-year">2026</span><span class="brand-name">Rétrospective critique</span></a>
+      <nav class="mainnav" aria-label="Navigation principale">
+        {%- set sec = page.url.split("/")[1] -%}
+        <a href="/rapport/geopolitique-conflits/" {% if sec == "rapport" %}aria-current="true"{% endif %}>Rapport</a>
+        <a href="/chronologie/" {% if sec == "chronologie" %}aria-current="page"{% endif %}>Chronologie</a>
+        <a href="/dossiers/" {% if sec == "dossiers" %}aria-current="true"{% endif %}>Dossiers</a>
+        <a href="/methode/" {% if sec == "methode" %}aria-current="page"{% endif %}>À vérifier</a>
+        <a href="/sources/" {% if sec == "sources" %}aria-current="page"{% endif %}>Sources</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    {{ content | safe }}
+  </main>
+  <footer class="colophon">
+    <div class="wrap">
+      <p>Rétrospective établie au {{ site.asOf }}. Les chiffres signalés <span class="flag flag-verify flag-inline">à vérifier</span>, les bilans <span class="flag flag-provisional flag-inline">provisoires</span> et les <span class="flag flag-divergent flag-inline">écarts</span> entre sources sont recensés sur la page <a href="/methode/">À vérifier</a>.</p>
+      <p>Documents d'origine : <a href="/telechargements/retrospective-2026-rapport.md">rapport (.md)</a>, <a href="/telechargements/retrospective-2026-edition-1.docx">dossier A (.docx)</a>, <a href="/telechargements/retrospective-2026-edition-2.docx">dossier B (.docx)</a>. Site statique généré avec Eleventy · <a href="{{ site.repo }}">code source</a>.</p>
+    </div>
+  </footer>
+  <script src="/assets/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+{
+ "a": {
+  "letter": "a",
+  "title": "Rétrospective critique de l'année 2026 : l'an I du choc des réalités matérielles",
+  "headline": "l'an I du choc des réalités matérielles",
+  "file": "retrospective-2026-edition-1.docx",
+  "chapters": [
+   {
+    "slug": "introduction",
+    "short": "Introduction",
+    "title": "Introduction"
+   },
+   {
+    "slug": "l-ordre-geopolitique-disloque",
+    "short": "L'ordre géopolitique disloqué",
+    "title": "L'ordre géopolitique disloqué : l'illusion de la force décisive"
+   },
+   {
+    "slug": "catastrophes-oubliees-faillite-humanitaire-et-droit",
+    "short": "Catastrophes oubliées, faillite humanitaire et droit international sous tension",
+    "title": "Catastrophes oubliées, faillite humanitaire et droit international sous tension"
+   },
+   {
+    "slug": "l-onde-de-choc-electorale",
+    "short": "L'onde de choc électorale",
+    "title": "L'onde de choc électorale : contre-offensive démocratique et fractures politiques"
+   },
+   {
+    "slug": "economie-mondiale",
+    "short": "Économie mondiale",
+    "title": "Économie mondiale : choc d'Ormuz, revers judiciaire des tarifs et virage restrictif de la Fed"
+   },
+   {
+    "slug": "technologie-ia-et-espace",
+    "short": "Technologie, IA et espace",
+    "title": "Technologie, IA et espace : le triomphe confronté aux limites physiques et sécuritaires"
+   },
+   {
+    "slug": "climat-biodiversite-et-energie",
+    "short": "Climat, biodiversité et énergie",
+    "title": "Climat, biodiversité et énergie : la faillite de la COP31 et le paradoxe de la transition"
+   },
+   {
+    "slug": "sports-et-societes",
+    "short": "Sports et sociétés",
+    "title": "Sports et sociétés : les méga-événements comme révélateurs des fractures politiques"
+   }
+  ]
+ },
+ "b": {
+  "letter": "b",
+  "title": "Rétrospective critique 2026 : l'année où les amortisseurs du système mondial ont cédé",
+  "headline": "l'année où les amortisseurs du système mondial ont cédé",
+  "file": "retrospective-2026-edition-2.docx",
+  "chapters": [
+   {
+    "slug": "introduction",
+    "short": "Introduction",
+    "title": "Introduction"
+   },
+   {
+    "slug": "geopolitique-des-chocs-et-diplomatie",
+    "short": "Géopolitique des chocs et diplomatie de façade",
+    "title": "Géopolitique des chocs et diplomatie de façade"
+   },
+   {
+    "slug": "le-paradoxe-macroeconomique",
+    "short": "Le paradoxe macroéconomique",
+    "title": "Le paradoxe macroéconomique : l'IA en soutien d'un monde sous contrainte énergétique"
+   },
+   {
+    "slug": "urgence-climatique-catastrophes-et-deroute",
+    "short": "Urgence climatique, catastrophes et déroute du multilatéralisme vert",
+    "title": "Urgence climatique, catastrophes et déroute du multilatéralisme vert"
+   },
+   {
+    "slug": "technologie-souverainete-et-desillusion",
+    "short": "Technologie, souveraineté et désillusion sur l'IA",
+    "title": "Technologie, souveraineté et désillusion sur l'IA"
+   },
+   {
+    "slug": "fracture-democratique-revoltes-sociales-et-hiver",
+    "short": "Fracture démocratique, révoltes sociales et hiver démographique",
+    "title": "Fracture démocratique, révoltes sociales et hiver démographique"
+   },
+   {
+    "slug": "bilan-critique",
+    "short": "Bilan critique",
+    "title": "Bilan critique : quelles vulnérabilités pour 2027 ?"
+   }
+  ]
+ }
+}
