@@ -1,0 +1,7 @@
+---
+title: "Bilan critique : quelles vulnérabilités pour 2027 ?"
+short: "Bilan critique"
+order: 6
+permalink: "/dossiers/b/bilan-critique/"
+---
+L'année 2026 aura acté le passage d'un ordre international fondé sur des règles vers un régime de forte volatilité géopolitique et économique, où l'énergie, la technologie et le rapport de force s'entremêlent<sup>3</sup>. La combinaison d'une croissance mondiale tirée de manière asymétrique par la dette et les dépenses d'IA, d'un rebond inflationniste d'origine énergétique qui ferme la porte à une détente rapide des taux, d'une impuissance multilatérale sur le climat en plein épisode El Niño intense et d'une colère sociale persistante laisse les États et les marchés avec des amortisseurs historiquement réduits à l'entrée de 2027<sup>1</sup>. Trois échéances critiques serviront de tests dès le premier semestre 2027 : l'expiration de la trêve commerciale sino-américaine le 10 janvier<sup>5</sup>, la capacité des économies surendettées à absorber de nouvelles hausses de taux sans décrochage de l'activité<sup>10</sup>, et les répercussions agricoles de l'intensification attendue d'El Niño en 2027–2028<sup>13</sup>. Dans un monde où la stabilité à court terme de 2026 a été obtenue au prix de fragilités accumulées, le principal enseignement de cette rétrospective est que l'exceptionnalité des chocs est devenue un paramètre permanent de gouvernance<sup>17</sup>.

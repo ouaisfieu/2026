@@ -1,0 +1,65 @@
+---
+layout: base.njk
+title: Chronologie 2026
+description: Les moments clés de 2026, mois par mois, filtrables par thème.
+bodyClass: page-chrono
+---
+{%- set groups = chronologie.events | byMonth -%}
+<div class="wrap">
+  <header class="page-head">
+    <h1>Chronologie 2026</h1>
+    <p class="section-intro">{{ chronologie.events | countBy("doc", "rapport") }} moments clés du rapport principal, complétés par {{ chronologie.events.length - (chronologie.events | countBy("doc", "rapport")) }} événements tirés des dossiers complémentaires. Chaque entrée renvoie au chapitre qui l'analyse et, quand elle existe, à sa source.</p>
+  </header>
+
+  <form class="chrono-controls" id="chrono-controls" hidden>
+    <fieldset class="chips">
+      <legend>Thèmes</legend>
+      {%- for key, label in chronologie.themes %}
+      <button type="button" class="chip theme-{{ key }}" data-theme="{{ key }}" aria-pressed="true">{{ label }}</button>
+      {%- endfor %}
+    </fieldset>
+    <div class="chrono-row">
+      <label class="toggle"><input type="checkbox" id="show-dossiers" checked> Inclure les dossiers complémentaires</label>
+      <label class="toggle"><input type="checkbox" id="only-flags"> Seulement les chiffres signalés</label>
+      <label class="search"><span class="visually-hidden">Rechercher</span><input type="search" id="chrono-q" placeholder="Rechercher (Iran, Belgique, COP31…)"></label>
+    </div>
+    <p class="chrono-count" aria-live="polite" id="chrono-count"></p>
+  </form>
+
+  <nav class="month-nav" aria-label="Mois">
+    <ol>
+      {%- for g in groups %}
+      <li><a href="#{{ g.name | slugify }}" data-month="{{ g.i }}">{{ g.i | monthShort }}<span class="mn-count">{{ g.events.length }}</span></a></li>
+      {%- endfor %}
+    </ol>
+  </nav>
+
+  <div class="timeline">
+    {%- for g in groups %}
+    <section class="tl-month" id="{{ g.name | slugify }}" data-month="{{ g.i }}" aria-labelledby="m-{{ g.i }}">
+      <h2 id="m-{{ g.i }}" class="tl-month-title">{{ g.name }}</h2>
+      <ol class="tl-list">
+        {%- for e in g.events %}
+        <li class="tl-ev theme-{{ e.theme }}{% if e.doc != 'rapport' %} is-dossier{% endif %}" data-theme="{{ e.theme }}" data-doc="{{ e.doc }}" data-flag="{{ e.flag.type if e.flag else '' }}">
+          <p class="tl-date"><time datetime="{{ e.start }}">{{ e.when }}</time></p>
+          <div class="tl-body">
+            <p class="tl-text">{{ e.text }}
+              {%- if e.flag %} <span class="flag flag-{{ e.flag.type }} flag-inline" title="{{ e.flag.note }}">{{ annotations.types[e.flag.type].label }}</span>{% endif %}
+            </p>
+            {% if e.flag %}<p class="tl-flagnote">{{ e.flag.note }}</p>{% endif %}
+            <p class="tl-meta">
+              <span class="tl-theme">{{ chronologie.themes[e.theme] }}</span>
+              {% if e.doc != "rapport" %}<span class="tl-doc">{{ docs[e.doc].short }}</span>{% endif %}
+              {% if e.chapter %}<a href="{{ e.chapter }}">Lire l'analyse</a>{% endif %}
+              {%- for n in e.sources %}{% set s = n | source(e.doc) %}{% if s %}
+              <a class="tl-src" href="{{ s.url }}" rel="noopener noreferrer" target="_blank" title="{{ s.title }}">source {{ n }}</a>
+              {%- endif %}{% endfor %}
+            </p>
+          </div>
+        </li>
+        {%- endfor %}
+      </ol>
+    </section>
+    {%- endfor %}
+  </div>
+</div>

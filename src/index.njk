@@ -1,0 +1,77 @@
+---
+layout: base.njk
+title: Rétrospective critique 2026
+bodyClass: home
+---
+{%- set ann = annotations.items -%}
+<section class="hero">
+  <div class="wrap">
+    <p class="hero-kicker">Rétrospective critique · monde · {{ site.asOf }}</p>
+    <h1 class="hero-title">L'année où la force a remplacé la règle, <em>et où les électeurs ont repris la parole</em></h1>
+    <div class="hero-lede">{{ rapport.lede | md | citeify("rapport") | safe }}</div>
+    <p class="hero-actions">
+      <a class="btn btn-primary" href="/rapport/geopolitique-conflits/">Lire le rapport</a>
+      <a class="btn" href="/chronologie/">Parcourir la chronologie</a>
+    </p>
+  </div>
+</section>
+
+<section class="wrap tldr" aria-labelledby="tldr-title">
+  <h2 id="tldr-title" class="section-title">En bref</h2>
+  <div class="tldr-grid">
+    {{ rapport.tldr | md | citeify("rapport") | safe }}
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="chap-title">
+  <h2 id="chap-title" class="section-title">Huit chapitres</h2>
+  <p class="section-intro">Chaque chapitre sépare <strong>les faits</strong> de leur <strong>lecture critique</strong> : interprétations divergentes, incertitudes sur les chiffres, angles morts.</p>
+  <ol class="chapter-cards">
+    {%- for c in rapport.chapters %}{% if c.number %}
+    <li><a href="/rapport/{{ c.slug }}/"><span class="cc-num">{{ c.number }}</span><span class="cc-title">{{ c.title }}</span></a></li>
+    {%- endif %}{% endfor %}
+  </ol>
+  <ul class="chapter-extras">
+    <li><a href="/rapport/tendances/">Synthèse : les grandes tendances de 2026 →</a></li>
+    <li><a href="/rapport/questions-2027/">Questions ouvertes pour 2027 →</a></li>
+    <li><a href="/rapport/mises-en-garde/">Mises en garde méthodologiques →</a></li>
+  </ul>
+</section>
+
+<section class="wrap year-strip-section" aria-labelledby="chrono-title">
+  <h2 id="chrono-title" class="section-title">L'année, mois par mois</h2>
+  {%- set groups = chronologie.events | byMonth -%}
+  <ol class="year-strip">
+    {%- for g in groups %}
+    <li>
+      <a href="/chronologie/#{{ g.name | slugify }}">
+        <span class="ys-month">{{ g.i | monthShort }}</span>
+        <span class="ys-bar" style="--n: {{ g.events.length }}"></span>
+        <span class="ys-count">{{ g.events.length }}</span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ol>
+  <p><a href="/chronologie/">{{ chronologie.events.length }} événements datés, filtrables par thème →</a></p>
+</section>
+
+<section class="wrap split" aria-label="Fiabilité et compléments">
+  <div class="panel panel-warn">
+    <h2>Ce qu'il faut lire avec prudence</h2>
+    <p>Les passages fragiles sont marqués dans le texte :</p>
+    <ul class="legend">
+      <li><span class="flag flag-verify flag-inline">à vérifier</span> {{ ann | countBy("type", "verify") }} chiffres issus de compilations, non de sources primaires (Nobel de la paix, pic du Brent, pacte de La Mecque, participation aux midterms…)</li>
+      <li><span class="flag flag-provisional flag-inline">provisoire</span> {{ ann | countBy("type", "provisional") }} bilans humains ou épidémiques non consolidés</li>
+      <li><span class="flag flag-divergent flag-inline">écart</span> {{ ann | countBy("type", "divergent") }} chiffres qui diffèrent d'un document à l'autre</li>
+    </ul>
+    <p><a href="/methode/">Voir la liste complète →</a></p>
+  </div>
+  <div class="panel">
+    <h2>Deux dossiers complémentaires</h2>
+    <p>Deux versions de travail plus longues, avec leurs propres sources, approfondissent l'humanitaire, la macroéconomie, la technologie et le climat.</p>
+    <ul class="dossier-links">
+      <li><a href="/dossiers/a/introduction/"><strong>Dossier A</strong> · {{ dossiers.a.headline }}</a></li>
+      <li><a href="/dossiers/b/introduction/"><strong>Dossier B</strong> · {{ dossiers.b.headline }}</a></li>
+    </ul>
+  </div>
+</section>

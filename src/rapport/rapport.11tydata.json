@@ -1,0 +1,7 @@
+{
+  "doc": "rapport",
+  "layout": "chapter.njk",
+  "tags": [
+    "rapport"
+  ]
+}

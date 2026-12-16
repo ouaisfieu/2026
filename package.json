@@ -1,0 +1,19 @@
+{
+  "name": "retrospective-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rétrospective critique mondiale 2026 — site statique (Eleventy)",
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "import": "python3 scripts/import_sources.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "markdown-it": "^14.3.4"
+  }
+}
