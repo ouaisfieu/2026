@@ -20,6 +20,7 @@
       <nav class="mainnav" aria-label="Navigation principale">
         {%- set sec = page.url.split("/")[1] -%}
         <a href="/rapport/geopolitique-conflits/" {% if sec == "rapport" %}aria-current="true"{% endif %}>Rapport</a>
+        <a href="/classement/" {% if sec == "classement" %}aria-current="page"{% endif %}>Le pire de 2026</a>
         <a href="/chronologie/" {% if sec == "chronologie" %}aria-current="page"{% endif %}>Chronologie</a>
         <a href="/dossiers/" {% if sec == "dossiers" %}aria-current="true"{% endif %}>Dossiers</a>
         <a href="/methode/" {% if sec == "methode" %}aria-current="page"{% endif %}>À vérifier</a>

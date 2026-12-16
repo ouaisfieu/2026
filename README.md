@@ -12,6 +12,7 @@ Site statique (Jamstack) de la rétrospective critique mondiale 2026, généré 
 
 Autres pages :
 
+- `/classement/` : « Le pire de 2026 », classement argumenté des dix pires faits de l'année (critères explicites, bilans sourcés, candidats écartés, limites). Source : `src/classement.md`, mise en page `src/_includes/article.njk`.
 - `/chronologie/` : chronologie navigable (mois, thèmes, recherche, filtre « chiffres signalés »), construite à partir du tableau du rapport et complétée par les dossiers. Données : `src/_data/chronologie.json`.
 - `/methode/` : tous les passages marqués **à vérifier**, **provisoire** ou **écart** entre documents, avec lien vers le passage. Données : `src/_data/annotations.json`.
 - `/sources/` : les sources numérotées des trois documents. Dans le texte, chaque appel de note pointe directement vers sa source.

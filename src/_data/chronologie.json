@@ -49,7 +49,7 @@
    "sources": [],
    "flag": {
     "type": "provisional",
-    "note": "Fourchette d'estimation très large, non vérifiable de façon indépendante."
+    "note": "Fourchette non vérifiable de façon indépendante : 3 117 morts selon Téhéran, 7 007 morts nommés selon HRANA, plus de 20 000 selon un rapporteur de l'ONU."
    }
   },
   {
@@ -296,7 +296,7 @@
    ],
    "flag": {
     "type": "provisional",
-    "note": "Bilan épidémique provisoire (plus de 11 500 cas et 5 500 décès en novembre selon l'AFP)."
+    "note": "Bilan provisoire : 13 037 cas confirmés et 6 495 décès au 11 décembre (ONU Info). L'OMS date la déclaration de l'épidémie au 15 mai."
    }
   },
   {
@@ -444,7 +444,7 @@
    "sources": [],
    "flag": {
     "type": "provisional",
-    "note": "Bilan humain et matériel provisoire."
+    "note": "Dernier bilan officiel : 6 509 morts (24 août), avec des dizaines de milliers de disparus."
    }
   },
   {
@@ -551,7 +551,7 @@
    ],
    "flag": {
     "type": "provisional",
-    "note": "Bilan humain provisoire."
+    "note": "Bilan dépassé : 5 366 morts au Népal après la déclaration de décès des disparus (3 décembre), plus 43 au Tibet."
    }
   },
   {
