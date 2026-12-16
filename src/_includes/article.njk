@@ -1,0 +1,25 @@
+---
+layout: base.njk
+---
+{%- set body = content | decorate -%}
+{%- set headings = body | toc -%}
+<article class="chapter wrap">
+  <header class="chapter-head">
+    <p class="crumbs"><a href="/">Rétrospective critique 2026</a>{% if kicker %}<span class="chapnum">{{ kicker }}</span>{% endif %}</p>
+    <h1>{{ title }}</h1>
+    {% if note %}<p class="doc-note">{{ note }}</p>{% endif %}
+  </header>
+  <div class="chapter-grid">
+    <aside class="chapter-side" aria-label="Sur cette page">
+      {% if headings.length > 1 %}
+      <nav class="toc" aria-label="Sommaire">
+        <p class="toc-title">Sur cette page</p>
+        <ol>{% for h in headings %}<li><a href="#{{ h.id }}">{{ h.text }}</a></li>{% endfor %}</ol>
+      </nav>
+      {% endif %}
+    </aside>
+    <div class="prose">
+      {{ body | safe }}
+    </div>
+  </div>
+</article>
